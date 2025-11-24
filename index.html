@@ -1,11 +1,295 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Assignment_10</title>
+    <style>
+        body {
+
+            background-color: rgb(244, 249, 249);
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .item {
+
+            height: 400px;
+            width: 300px;
+            margin: 5px;
+            border: 1px solid rgb(227, 225, 225);
+            border-radius: 10px;
+            background-color: white;
+
+        }
+
+        .item:hovor {
+            border: 1px solid rgb(234, 232, 232);
+        }
+
+        .main_img {
+            border-radius: 10px 10px 0px 0px;
+            margin-bottom: 5px;
+        }
+
+        .project-heading {
+            font-size: 23px;
+            font-weight: 600;
+            font-family: cursive;
+            margin-bottom: 5px;
+        }
+
+        .sub_container {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .course-name {
+            background-color: rgb(194, 241, 246);
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+        .project-discription {
+            font-size: 14px;
+            color: rgb(159, 157, 157);
+        }
+
+        .tech-stack {
+            display: flex;
+            margin: 2px;
+            gap: 20px;
+        }
+
+        .card {
+            display: inline-flex;
+            align-items: center;
+            padding-left: 4px;
+            background: #f3f3f3;
+            border-radius: 30px;
+            border: 1px solid #ccc;
+            margin-right: 10px;
+
+        }
+
+
+        .project-duration {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+
+        }
+
+        .calender-img {
+            height: 18px;
+            width: 18px;
+            margin-right: 8px;
+        }
+
+        .project-durationsub-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .project-durationinfo {
+            font-size: 12px;
+            color: rgb(105, 105, 105);
+        }
+
+        .profile-img {
+            height: 19px;
+            margin-left: 35px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .project-developer {
+            font-size: 12px;
+            color: rgb(105, 105, 105);
+        }
+
+        .hr-line {
+            margin: 10px 0px;
+            border: 0.5px rgb(232, 230, 230) solid;
+        }
+
+        .reactions {
+            display: flex;
+            border-radius: 20px;
+            font-size: 12px;
+            align-items: center;
+            gap: 10px;
+            color: rgb(105, 105, 105);
+
+        }
+
+        .project-action {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgb(60, 60, 233);
+            justify-content: space-between;
+            margin-left: 80px;
+        }
+    </style>
 </head>
+
 <body>
-    
+    <div class="container">
+        <div class="item">
+            <img src="./images/card-1.png" width="300px" height="150px" class="main_img" />
+            <div class="sub_container">
+                <span class="project-heading">InfoTechShop</span><br>
+                <span class="course-name">Internship Cohort Program 6.0</span><br>
+                <p class="project-discription">This project serves as the foundation for an e-commerce website
+                    specializing in the sale of electronic gadgets. With ...</p>
+                <div class="tech-stack">
+                    <span class="card">HTML</span>
+                    <span class="card">CSS</span>
+                    <span class="card">GitHub</span>
+
+                </div>
+
+            </div>
+            <div class="project-duration">
+                <div class="project-durationsub-info">
+                    <img src="./images/calender.svg" class="calender-img" />
+                    <span class="project-durationinfo">Apr 2024 - Apr 2024</span>
+                    <img src="./images/sneha.jpeg" class="profile-img">
+                    <span class="project-developer">Sneha More</span>
+                </div>
+            </div>
+            <hr class="hr-line" />
+            <div class="reactions">
+                <img src="./images/clap.svg" height="20px">
+                <span>20</span>
+                <img src="./images/comment.svg" height="20px">
+                <span>10</span>
+                <img src="./images/share.svg" height="20px">
+                <div class="project-action">
+                    <span>See more</span>
+                    <img src="./images/arrow.png" height="15px" />
+                </div>
+            </div>
+        </div>
+
+
+        <div class="item">
+            <img src="./images/card-2.jpeg" width="300px" height="170px" class="main_img" />
+            <div class="sub_container">
+                <span class="project-heading">Road To Code</span><br>
+                <span class="course-name">Internship Cohort Program 6.0</span><br>
+                <p class="project-discription">We help you to learn the latest technologies and tools to kickstart your
+                    career in tech</p>
+                <div class="tech-stack">
+                    <span class="card">HTML</span>
+                    <span class="card">CSS</span>
+                    <span class="card">GitHub</span>
+
+                </div>
+                <div class="project-duration">
+                    <div class="project-durationsub-info">
+                        <img src="./images/calender.svg" class="calender-img" />
+                        <span class="project-durationinfo">Jan 2023 - May 2025</span>
+                        <img src="./images/Suraj-shende.webp" class="profile-img">
+                        <span class="project-developer">Suraj Shende</span>
+                    </div>
+                </div>
+                <hr class="hr-line" />
+                <div class="reactions">
+                    <img src="./images/clap.svg" height="20px">
+                    <span>20</span>
+                    <img src="./images/comment.svg" height="20px">
+                    <span>10</span>
+                    <img src="./images/share.svg" height="20px">
+                    <div class="project-action">
+                        <span>See more</span>
+                        <img src="./images/arrow.png" height="15px" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="item">
+            <img src="./images/card-3.png" width="300px" height="160px" class="main_img" />
+            <div class="sub_container">
+                <span class="project-heading">Spaceship</span><br>
+                <span class="course-name">Internship Cohort Program 3.0</span><br>
+                <p class="project-discription">Spaceship is a mini Wikipedia 📖 for computer science students, created
+                    by
+                    RoadToCode..</p>
+                <div class="tech-stack">
+                    <span class="card">HTML</span>
+                    <span class="card">CSS</span>
+                    <span class="card">GitHub</span>
+
+                </div>
+                <div class="project-duration">
+                    <div class="project-durationsub-info">
+                        <img src="./images/calender.svg" class="calender-img" />
+                        <span class="project-durationinfo">Apr 2024 - Apr 2024</span>
+                        <img src="./images/Pinki -hole.webp" class="profile-img">
+                        <span class="project-developer">Pinki Hole</span>
+                    </div>
+                </div>
+                <hr class="hr-line" />
+                <div class="reactions">
+                    <img src="./images/clap.svg" height="20px">
+                    <span>20</span>
+                    <img src="./images/comment.svg" height="20px">
+                    <span>10</span>
+                    <img src="./images/share.svg" height="20px">
+                    <div class="project-action">
+                        <span>See more</span>
+                        <img src="./images/arrow.png" height="15px" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="item">
+            <img src="./images/card-4.jpg" width="300px" height="150px" class="main_img" />
+            <div class="sub_container">
+                <span class="project-heading">Creative Design</span><br>
+                <span class="course-name">Clean interfaces. Clear outcomes.</span><br>
+                <p class="project-discription">This modern and minimal design template is crafted for creatives,
+                    professionals, and agencies who want to present their work with clarity and style.</p>
+                <div class="tech-stack">
+                    <span class="card">HTML</span>
+                    <span class="card">CSS</span>
+                    <span class="card">GitHub</span>
+
+                </div>
+                <div class="project-duration">
+                    <div class="project-durationsub-info">
+                        <img src="./images/calender.svg" class="calender-img" />
+                        <span class="project-durationinfo">Jan 2024 - Apr 2024</span>
+                        <img src="./images/sneha.jpeg" class="profile-img">
+                        <span class="project-developer">Sneha More</span>
+                    </div>
+                </div>
+                <hr class="hr-line" />
+                <div class="reactions" >
+                    <img src="./images/clap.svg" height="20px">
+                    <span>20</span>
+                    <img src="./images/comment.svg" height="20px">
+                    <span>10</span>
+                    <img src="./images/share.svg" height="20px">
+                    <div class="project-action">
+                        <span>See more</span>
+                        <img src="./images/arrow.png" height="15px" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
 </body>
+
 </html>
